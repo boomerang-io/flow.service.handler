@@ -1,7 +1,7 @@
 FROM eclipse-temurin:17-jdk-alpine
 
-RUN apk update && \
-    apk upgrade --no-cache binutils brotli-libs
+RUN apk upgrade --no-cache binutils && \
+    apk add --no-cache 'brotli-libs>=1.2.1-r0'
     
 ENV JAVA_OPTS=""
 ENV BMRG_HOME=/opt/boomerang
